@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+ <rect width="640" height="400" rx="12" fill="#292038"/>
+ <g font-family="Georgia, serif" fill="#fff7e6" font-size="24" text-anchor="middle">
+  <rect x="12" y="12" width="302" height="182" rx="8" fill="#46634c"/>
+  <circle cx="245" cy="60" r="30" fill="#d6a84b"/><path d="M12 145 85 70 152 130 205 87 314 150V194H12Z" fill="#293e35"/><path d="M120 145V92H133V78H147V92H165V145Z" fill="#d1be8b"/><text x="163" y="177">Dominaria</text>
+  <rect x="326" y="12" width="302" height="182" rx="8" fill="#71536e"/>
+  <path d="M326 150V95H348V62H367V95H391V45H422V105H445V73H466V110H480V35H511V92H535V60H565V100H590V70H612V150Z" fill="#382b46"/><path d="M401 62V92M495 48V89M550 75V95M356 78V91" stroke="#d6a84b" stroke-width="5"/><text x="477" y="177">Ravnica</text>
+  <rect x="12" y="206" width="302" height="182" rx="8" fill="#464b67"/>
+  <circle cx="237" cy="254" r="33" fill="#e3dfc7"/><path d="M12 343 70 309 130 338 200 300 314 343V388H12Z" fill="#28243b"/><path d="M110 344V280L127 265 145 280V344M150 344V256L170 228 190 256V344M195 344V280L213 263 230 280V344" fill="#28243b"/><path d="M167 280H174V303H167Z" fill="#d6a84b"/><text x="163" y="371">Innistrad</text>
+  <rect x="326" y="206" width="302" height="182" rx="8" fill="#487f83"/>
+  <path d="M326 340 372 292 410 323 465 289 510 330 555 270 628 340V388H326Z" fill="#27575a"/><path d="M390 230 421 251 404 291 378 253Z M530 220 558 245 537 287 509 246Z M468 245 484 263 472 288 452 263Z" fill="#d4c49d"/><text x="477" y="371">Zendikar</text>
+ </g>
+</svg>

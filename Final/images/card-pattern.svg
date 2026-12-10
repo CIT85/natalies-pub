@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 620">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#32234a"/><stop offset="1" stop-color="#9868a0"/></linearGradient><pattern id="diamonds" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M40 0 80 40 40 80 0 40Z" fill="none" stroke="#d6a84b" stroke-opacity=".25"/></pattern></defs>
+  <rect width="1400" height="620" fill="url(#bg)"/><rect width="1400" height="620" fill="url(#diamonds)"/>
+  <g transform="translate(850 80) rotate(-14 150 220)"><rect width="270" height="420" rx="20" fill="#36234f" stroke="#d6a84b" stroke-width="5"/><rect x="18" y="18" width="234" height="384" rx="12" fill="none" stroke="#d6a84b" stroke-width="2"/><path d="M135 70 225 210 135 350 45 210Z" fill="none" stroke="#d6a84b" stroke-width="4"/><circle cx="135" cy="210" r="50" fill="#8c699c" stroke="#d6a84b" stroke-width="3"/></g>
+  <g transform="translate(1060 110) rotate(15 135 210)"><rect width="270" height="420" rx="20" fill="#4d3469" stroke="#d6a84b" stroke-width="5"/><rect x="18" y="18" width="234" height="384" rx="12" fill="none" stroke="#d6a84b" stroke-width="2"/><path d="M135 74 223 210 135 346 47 210Z" fill="none" stroke="#d6a84b" stroke-width="4"/><path d="M135 140 175 210 135 280 95 210Z" fill="#d6a84b"/></g>
+</svg>
