@@ -7,7 +7,7 @@ body {
     margin: 0;
     background-color: #F2EFE6;
     color: #282238;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Copperplate", "Palatino Linotype", serif;
     line-height: 1.65;
 }
 
@@ -18,7 +18,6 @@ img {
 }
 
 h1, h2, h3 {
-    font-family: Georgia, 'Times New Roman', serif;
     line-height: 1.2;
     margin-block: 0 0.65em;
     color: #42256D;
@@ -84,7 +83,6 @@ a:hover {
 }
 
 .site-name {
-    font-family: Georgia, 'Times New Roman', serif;
     font-size: 1.3rem;
     font-weight: bold;
     color: #F2EFE6;
@@ -94,7 +92,6 @@ a:hover {
 .site-name span {
     display: block;
     color: #D6A84B;
-    font-family: Arial, Helvetica, sans-serif;
     font-size: 0.75rem;
     font-weight: normal;
     letter-spacing: 0.1em;
@@ -165,7 +162,8 @@ a:hover {
 }
 
 .compact-hero { 
-    padding-block: 2.5rem; background-position: center bottom; 
+    padding-block: 2.5rem; 
+    background-position: center bottom; 
 }
 
 .eyebrow {
@@ -260,7 +258,8 @@ a:hover {
 }
 
 .cta-button:hover { 
-    background-color: #E8C779; color: #28183E; 
+    background-color: #E8C779; 
+    color: #28183E; 
 }
 
 /* Informational figures */
