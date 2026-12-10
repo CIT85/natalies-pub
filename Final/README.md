@@ -79,3 +79,8 @@ For my fonts, I will be using: "Copperplate", "Palatino Linotype", serif
 rem is used to scale the the font size of the root HTML, while using px means the font size will stay fixed. rem is used more as the way to allow people who use text readers, a way to still read the text, even if the font is changed. Keeping it in px, would make the reader ignore the settings of the user. 
 
 Padding is used for the inside of the element, giving more space within, while uisng margin will only increase the spacing outside the element and giving more spacing outside the element. 
+
+
+## Week 9 Sub Pages 
+
+I chose the other two pages, planes and deck building, due to my love for both honestly. I love to read and learn about the different planes, so that is why I included four that I personally enjoy. As for deck building, there are some good tips, as I love to build multiple decks, whether I have certain cards or not. 
